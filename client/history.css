@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    width:100%;
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    padding:40px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* HEADER */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+#backBtn{
+    padding:12px 18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+/* SEARCH */
+
+.search-box{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.search-box input{
+    flex:1;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    background:rgba(255,255,255,0.1);
+
+    color:white;
+}
+
+.search-box input::placeholder{
+    color:#ddd;
+}
+
+.search-box button{
+    padding:16px 22px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+/* HISTORY */
+
+.history-container{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.history-card{
+    background:rgba(255,255,255,0.08);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    line-height:1.8;
+
+    backdrop-filter:blur(8px);
+}
+
+.user-title{
+    color:#ef4444;
+    margin-bottom:8px;
+}
+
+.ai-title{
+    color:#22c55e;
+    margin-bottom:8px;
+    margin-top:15px;
+}
+
+.date{
+    margin-top:15px;
+    font-size:13px;
+    color:#ccc;
+}
+
+.empty{
+    width:100%;
+
+    padding:60px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:20px;
+}
+
+.empty i{
+    font-size:50px;
+    margin-bottom:20px;
+    color:#ef4444;
+}
+
+@media(max-width:768px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:20px;
+    }
+}

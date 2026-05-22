@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>FitAI Coach</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- FONT AWESOME -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div>
+
+        <h2 class="logo">
+
+          <i class="fa-solid fa-dumbbell"></i>
+
+          FitAI
+
+        </h2>
+
+        <button class="new-chat-btn" id="newChatBtn">
+
+          + New Workout
+
+        </button>
+
+      </div>
+
+      <!-- HISTORY SECTION -->
+      <div class="history-wrapper">
+
+        <h3>
+
+          <i class="fa-solid fa-clock-rotate-left"></i>
+
+          Chat History
+
+        </h3>
+
+        <div class="history-search">
+
+          <input
+            type="email"
+            id="historyEmail"
+            placeholder="Enter your email"
+          />
+
+          <!-- UPDATED BUTTON -->
+          <button id="loadHistoryBtn">
+
+            Load
+
+          </button>
+
+        </div>
+
+        <!-- HISTORY LIST -->
+        <div
+          class="history-list"
+          id="historyList"
+        >
+
+          <p class="empty-text">
+
+            No history loaded
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+      <!-- HEADER -->
+      <header class="header">
+
+        <h2>
+
+          AI Fitness Coach
+
+        </h2>
+
+        <div class="status">
+
+          <span class="dot"></span>
+
+          Active
+
+        </div>
+
+      </header>
+
+      <!-- CHAT AREA -->
+      <div
+        class="chat-container"
+        id="chatContainer"
+      >
+
+        <!-- BOT MESSAGE -->
+        <div class="message bot">
+
+          <div class="message-box">
+
+            <h4>
+
+              FitAI Coach
+
+            </h4>
+
+            <p>
+
+              Hello Champion 💪
+
+              <br><br>
+
+              Tell me:
+
+              <br>
+
+              🏋️ Your Goal
+
+              <br>
+
+              ⚖️ Weight
+
+              <br>
+
+              📏 Height
+
+              <br>
+
+              🍎 Diet Preference
+
+              <br>
+
+              ⏱️ Workout Duration
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- INPUT AREA -->
+      <div class="input-area">
+
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Ask your AI fitness coach..."
+        />
+
+        <button id="sendBtn">
+
+          <i class="fa-solid fa-paper-plane"></i>
+
+        </button>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+  <!-- SMALL UPDATE -->
+  <script>
+
+    const loadHistoryBtn =
+      document.getElementById(
+        "loadHistoryBtn"
+      );
+
+    const historyEmail =
+      document.getElementById(
+        "historyEmail"
+      );
+
+    // REDIRECT TO HISTORY PAGE
+    loadHistoryBtn.addEventListener(
+      "click",
+      () => {
+
+        const email =
+          historyEmail.value.trim();
+
+        // VALIDATION
+        if (!email) {
+
+          alert(
+            "Please enter your email"
+          );
+
+          return;
+        }
+
+        // SAVE EMAIL
+        localStorage.setItem(
+          "userEmail",
+          email
+        );
+
+        // REDIRECT
+        window.location.href =
+          "history.html";
+      }
+    );
+
+  </script>
+
+</body>
+
+</html>

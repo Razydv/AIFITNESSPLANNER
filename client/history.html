@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>FitAI Chat History</title>
+
+  <link rel="stylesheet" href="history.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+
+      <h1>
+
+        <i class="fa-solid fa-clock-rotate-left"></i>
+
+        Fitness Chat History
+
+      </h1>
+
+      <button id="backBtn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+      </button>
+
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+
+      <input
+        type="email"
+        id="emailInput"
+        placeholder="Enter your email"
+      />
+
+      <button id="loadBtn">
+
+        Load History
+
+      </button>
+
+    </div>
+
+    <!-- HISTORY CONTAINER -->
+    <div
+      class="history-container"
+      id="historyContainer"
+    >
+
+      <div class="empty">
+
+        <i class="fa-solid fa-comments"></i>
+
+        <p>
+
+          No chat history loaded
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="history.js"></script>
+
+</body>
+
+</html>
